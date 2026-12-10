@@ -2,6 +2,10 @@
 
 ブラウザで動くシンプルな TODO アプリです。依存パッケージはなく、データはブラウザの localStorage に保存されます。
 
+**公開ページ: https://ozaki-yohei.github.io/todo/**
+
+`main` にプッシュすると、GitHub Actions がテストを実行し、通れば GitHub Pages に自動でデプロイします（`.github/workflows/pages.yml`）。
+
 ## 使い方
 
 Node.js 18 以上が必要です。
